@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<meta name="description" content="رحلتي في بايثون — دروس ومجالات وتقدم محفوظ">
-<title>رحلتي | بايثون من أول سطر لاختيار المجال</title>
+<meta name="robots" content="index,follow">
+<meta name="description" content="رحلة تعلم Python تفاعلية: خريطة طريق، دروس، تقدم محفوظ، اختبارات ومراجعة عملية.">
+<meta name="theme-color" content="#0c1a2c">
+<title>Python Island | رحلتي في تعلم بايثون</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Kufi+Arabic:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -409,6 +410,24 @@ footer{text-align:center;color:var(--mut);padding:10px 20px 40px;font-weight:700
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
  .reveal{opacity:1;transform:none}
 }
+
+/* ---------- Python Island V2: learning studio + responsive polish ---------- */
+:root{--island:#0c1a2c;--island2:#142943;--gold:#ffd43b;--teal:#35c6a4;--soft-shadow:0 14px 34px rgba(15,28,48,.09)}
+.learning-studio{margin:24px 0 12px;padding:clamp(18px,3vw,28px);border:1px solid rgba(55,118,171,.18);background:linear-gradient(135deg,#fffdf7 0%,#f2f7f6 100%);overflow:hidden;position:relative}
+.studio-head{display:flex;align-items:center;justify-content:space-between;gap:14px}.studio-kicker{display:block;color:#3776ab;font-size:.69rem;font-weight:900;letter-spacing:.13em;direction:ltr;text-align:right}.studio-head h2,.lab-intro h2{font-size:clamp(1.15rem,3vw,1.55rem);margin:3px 0}.studio-head p,.lab-intro p{color:var(--mut);font-size:.9rem}.studio-orb{width:54px;height:54px;display:grid;place-items:center;border-radius:18px;background:linear-gradient(145deg,#173a5c,#3776ab);color:#ffd43b;font-size:1.7rem;box-shadow:0 10px 24px #3776ab35;transform:rotate(-8deg)}
+.studio-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}.studio-action{display:grid;gap:4px;text-decoration:none;color:var(--txt);background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;transition:transform .2s,border-color .2s,box-shadow .2s}.studio-action:hover{transform:translateY(-3px);border-color:#8ab3d0;box-shadow:var(--soft-shadow)}.studio-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:#eaf2f8;color:#245a86;font-size:1.25rem;font-weight:900}.studio-action b{font-size:.93rem}.studio-action small{font-size:.76rem;color:var(--mut)}
+.lab-layout{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 30px}.lab-layout>.lab-intro{grid-column:1/-1;background:radial-gradient(100% 130% at 100% 0,#244b70 0,#101d32 62%);color:#f5f2e9;border:0;padding:24px}.lab-intro .studio-kicker{color:#ffd43b}.lab-intro p{color:#c4d0df;max-width:68ch}.lab-stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.lab-stats div{min-width:104px;padding:9px 14px;border:1px solid #ffffff24;border-radius:13px;background:#ffffff0b;display:grid}.lab-stats b{font-size:1.2rem;color:#ffd43b}.lab-stats small{font-size:.72rem;color:#d0d9e5}.lab-card{padding:20px;border:1px solid var(--line);box-shadow:var(--soft-shadow);min-width:0}.lab-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.lab-card h3{font-size:1.1rem;margin-top:2px}.lab-chip{font-size:.7rem;font-weight:800;color:#245a86;background:#eaf2f8;border-radius:999px;padding:5px 10px;white-space:nowrap}.lab-muted{color:var(--mut);font-size:.86rem;margin:7px 0 14px}.lab-buttons,.backup-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.lab-buttons .btn,.backup-actions .btn{min-height:43px;padding:8px 15px;font-size:.84rem}.lab-secondary{color:var(--txt);border:1px solid var(--line);background:#fff}.quiz-question{padding:14px 0;border-top:1px solid var(--line)}.quiz-question h4{font-size:.93rem;margin-bottom:9px}.quiz-options{display:grid;gap:7px}.quiz-option{display:flex;align-items:center;gap:9px;text-align:right;padding:9px 11px;border:1px solid var(--line);border-radius:11px;background:#fff;font-size:.85rem;cursor:pointer}.quiz-option input{accent-color:#3776ab}.quiz-option:has(input:checked){border-color:#3776ab;background:#eef5fa}.quiz-result{margin-top:13px;padding:13px;border-radius:13px;background:#edf7f2;border:1px solid #c9e7d8}.quiz-result b{color:#16734e}.quiz-explain{font-size:.8rem;color:#4b5b55;margin-top:5px}.review-list{display:grid;gap:8px}.review-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}.review-item div{min-width:0}.review-item b{display:block;font-size:.84rem}.review-item small{display:block;color:var(--mut);font-size:.72rem}.review-item a{font-size:.75rem;font-weight:800;color:#245a86;text-decoration:none;white-space:nowrap}.review-empty{padding:16px;border-radius:12px;background:#edf7f2;color:#27634e;font-size:.84rem}.backup-note{color:var(--mut);font-size:.75rem;margin-top:10px}.file-import{position:relative;overflow:hidden;cursor:pointer}.file-import input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+.bnav{padding-bottom:max(7px,env(safe-area-inset-bottom));}.bnav a{min-width:0}.bnav a .ic{width:21px;height:21px}.view{animation:viewIn .28s ease-out}@keyframes viewIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e6b900;outline-offset:3px}.lesson{transition:background .2s,border-color .2s,transform .2s}.lesson:hover{border-color:#9bbbd2;transform:translateY(-1px)}
+@media(max-width:760px){.lab-layout{grid-template-columns:1fr}.lab-layout>.lab-intro{grid-column:auto}.studio-actions{grid-template-columns:1fr}.studio-action{grid-template-columns:38px 1fr;align-items:center;column-gap:10px}.studio-action small{grid-column:2}.studio-icon{grid-row:1/3}.lab-card{padding:16px}.lab-stats{gap:7px}.lab-stats div{flex:1;min-width:0}.bnav{overflow-x:auto;justify-content:flex-start;gap:2px}.bnav a{flex:1 0 54px;font-size:.66rem;padding-inline:3px}.bnav a .ic{width:19px;height:19px}}
+@media(max-width:380px){.bnav a{font-size:.6rem}.studio-orb{width:44px;height:44px}.lab-card-head{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.view{animation:none}.studio-action,.lesson{transition:none}}
+
+
+/* 3D adventure islands */
+.island-world{position:relative;overflow:hidden;margin:16px 0 22px;padding:clamp(16px,3vw,24px);border-radius:24px;color:#f3f5fa;background:radial-gradient(ellipse at 50% 115%,#244b63 0,transparent 48%),linear-gradient(145deg,#0b1728,#162d48 68%,#203b58);box-shadow:0 18px 42px #10253c24}.island-world:before,.island-world:after{content:"";position:absolute;border-radius:50%;background:#d8eaff;opacity:.55;box-shadow:80px 34px 0 -1px #d8eaff,190px -10px 0 -1px #d8eaff,340px 42px 0 -1px #d8eaff,520px 4px 0 -1px #d8eaff;width:3px;height:3px;top:25px;right:8%}.island-world:after{top:auto;bottom:35px;right:55%;opacity:.28}.island-world-top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:relative;z-index:1}.island-world-top .studio-kicker{color:#ffd43b}.island-world-top h3{font-size:1.2rem;margin:3px 0}.island-world-top p{font-size:.8rem;color:#bdcadd}.world-compass{width:42px;height:42px;border:1px solid #ffffff30;border-radius:50%;display:grid;place-items:center;color:#ffd43b;font-size:1.5rem}.island-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2vw,20px);position:relative;z-index:1;margin-top:28px}.island-node{position:relative;display:flex;align-items:center;flex-direction:column;gap:4px;text-align:center;min-width:0;text-decoration:none;color:#f7f7f2;padding:12px 8px 13px;border-radius:18px;border:1px solid #ffffff1c;background:linear-gradient(180deg,#ffffff12,#ffffff05);transition:transform .22s,border-color .22s,background .22s}.island-node:hover{transform:translateY(-5px);border-color:#ffffff70;background:#ffffff16}.island-node:before{content:"";position:absolute;z-index:-1;bottom:49px;width:82%;height:28px;border-radius:50%;background:#050b14;filter:blur(12px);opacity:.65}.island-number{font-size:.65rem;font-weight:900;letter-spacing:.14em;color:#a9bdd3;direction:ltr}.island-art{height:86px;width:100%;display:grid;place-items:center;position:relative;isolation:isolate}.island-art:before{content:"";position:absolute;bottom:10px;width:94px;max-width:90%;height:32px;border-radius:50%;background:linear-gradient(180deg,#a9d9cf 0 25%,#387d72 26% 55%,#1e4d54 56%);transform:perspective(80px) rotateX(17deg);box-shadow:0 10px 0 -3px #173d4b,0 16px 17px #0008}.island-art:after{content:"";position:absolute;bottom:35px;width:64px;height:42px;border-radius:48% 52% 20% 20%;background:linear-gradient(140deg,#6ebd85,#287b65);clip-path:polygon(0 100%,15% 48%,32% 64%,48% 0,64% 55%,83% 28%,100% 100%);filter:drop-shadow(0 4px 0 #174f49)}.island-art b{z-index:2;align-self:start;margin-top:7px;width:31px;height:31px;display:grid;place-items:center;border-radius:10px;background:#0b1a2acc;border:1px solid #ffffff55;color:#fff;font-size:1rem;box-shadow:0 4px 12px #0005}.island-art i{position:absolute;z-index:2;bottom:46px;right:calc(50% - 31px);width:8px;height:14px;border-radius:8px 8px 2px 2px;background:#e5c078;box-shadow:8px 3px 0 -2px #fff2}.island-node strong{font-size:.83rem}.island-node small{font-size:.67rem;color:#b8c9dc;direction:ltr}.island-node em{font-style:normal;font-size:.72rem;font-weight:900;color:#ffd43b;margin-top:3px}.island-violet .island-art:after{background:linear-gradient(140deg,#b49bdf,#6751a6)}.island-green .island-art:after{background:linear-gradient(140deg,#86c99b,#367c65)}.island-gold .island-art:after{background:linear-gradient(140deg,#e9c77e,#9c743c)}.island-node.current-node{border-color:#ffd43b;background:#ffd43b13;box-shadow:0 0 0 1px #ffd43b25,0 10px 30px #ffd43b13}.island-node.done-node{border-color:#45c49b88}.island-node.done-node em{color:#75e2b9}.world-legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;color:#b9c9d8;font-size:.68rem;position:relative;z-index:1}.world-legend span{display:flex;align-items:center;gap:6px}.world-legend i{width:8px;height:8px;border-radius:50%;display:inline-block}.legend-current{background:#ffd43b}.legend-done{background:#45c49b}.legend-next{background:#8da5bf}
+@media(max-width:650px){.island-track{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}.island-node{padding:9px 6px 11px}.island-art{height:74px}.island-art:before{width:82px}.island-art:after{width:56px;height:36px}.island-art i{bottom:41px}.island-node strong{font-size:.78rem}.world-legend{gap:9px;font-size:.63rem}}
+
 </style>
 </head>
 <body>
@@ -558,7 +577,16 @@ footer{text-align:center;color:var(--mut);padding:10px 20px 40px;font-weight:700
     <span class="menu-desc">خطة مذاكرة على قد وردياتك</span></span>
     <span class="menu-chev"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></span></a>
   </div>
- </section>
+ 
+  <section class="learning-studio card anim" aria-label="مركز التعلم">
+   <div class="studio-head"><div><span class="studio-kicker">LEARNING STUDIO</span><h2>مركز التدريب والمراجعة</h2><p>ثبّت المعلومة بالتطبيق، مش بالمشاهدة بس.</p></div><span class="studio-orb" aria-hidden="true">✦</span></div>
+   <div class="studio-actions">
+    <a href="#/lab" class="studio-action"><span class="studio-icon">⌘</span><b>اختبر نفسك</b><small>اختبار سريع في بايثون</small></a>
+    <a href="#/lab" class="studio-action"><span class="studio-icon">↻</span><b>مراجعة ذكية</b><small>راجع اللي محتاج تثبيت</small></a>
+    <a href="#/lab" class="studio-action"><span class="studio-icon">⚑</span><b>تحدي عملي</b><small>مهمة قصيرة كل مرة</small></a>
+   </div>
+  </section>
+</section>
 
  <!-- ===== PAGE: roadmap map ===== -->
  <section class="view" id="view-map" hidden>
@@ -567,7 +595,17 @@ footer{text-align:center;color:var(--mut);padding:10px 20px 40px;font-weight:700
       <div class="page-title-row"><span class="page-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8z"/></svg></span>
       <div class="page-tt"><h2>خريطة الطريق</h2><p>امشِ على الأسهم من فوق لتحت، ودوس على أي خطوة تفتح لك صفحتها.</p></div>
       </div></div>
-  <div class="map-wrap"><div class="map-start anim"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4c4-2 8 2 12 0v10c-4 2-8-2-12 0"/></svg> ابدأ من هنا</div><div class="map-arrow anim" style="--d:90ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><a class="map-node anim" data-map-stage="1" style="--c1:#3776ab;--c2:#245a86;--d:130ms" href="#/stage-1"><span class="map-node-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="map-node-tt"><span class="map-node-step">الخطوة 1</span><span class="map-node-title">الأساسيات</span><span class="map-node-desc">12 درس</span></span><span class="map-node-side"><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span><span class="map-badge current-badge">انت هنا</span></span></a><div class="map-arrow anim" style="--d:180ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><a class="map-node anim" data-map-stage="2" style="--c1:#7c4dff;--c2:#512da8;--d:220ms" href="#/stage-2"><span class="map-node-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span><span class="map-node-tt"><span class="map-node-step">الخطوة 2</span><span class="map-node-title">البرمجة كائنية التوجه OOP</span><span class="map-node-desc">8 درس</span></span><span class="map-node-side"><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span><span class="map-badge current-badge">انت هنا</span></span></a><div class="map-arrow anim" style="--d:270ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><a class="map-node anim" data-map-stage="3" style="--c1:#0e9f8a;--c2:#076f60;--d:310ms" href="#/stage-3"><span class="map-node-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span class="map-node-tt"><span class="map-node-step">الخطوة 3</span><span class="map-node-title">مشاريع تثبّت اللي اتعلمته</span><span class="map-node-desc">6 درس</span></span><span class="map-node-side"><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span><span class="map-badge current-badge">انت هنا</span></span></a><div class="map-arrow anim" style="--d:360ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><a class="map-node anim" data-map-stage="4" style="--c1:#f59e0b;--c2:#d97706;--d:400ms" href="#/stage-4"><span class="map-node-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg></span><span class="map-node-tt"><span class="map-node-step">الخطوة 4</span><span class="map-node-title">أدوات الشغل الحقيقي</span><span class="map-node-desc">8 درس</span></span><span class="map-node-side"><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span><span class="map-badge current-badge">انت هنا</span></span></a><div class="map-arrow anim" style="--d:460ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><div class="map-decide anim" style="--d:500ms"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8z"/></svg> خلصت الأساس؟ اختار مجالك</div><div class="map-branch anim" style="--d:540ms" aria-hidden="true"><span></span><span></span><span></span><span></span></div><div class="map-fields"><a class="map-field anim" data-map-field="ai" style="--d:580ms" href="#/field-ai"><span class="map-node-ic field-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path hidden d="M12 4a3 3 0 0 0-3-1 3.5 3.5 0 0 0-3.5 3.5c-1 .5-1.5 1.4-1.5 2.5 0 .4.1.8.2 1.1A3.5 3.5 0 0 0 6 17a3.5 3.5 0 0 0 3 3.4V12"/><path d="M12 4a3 3 0 0 1 3-1 3.5 3.5 0 0 1 3.5 3.5c1 .5 1.5 1.4 1.5 2.5 0 .4-.1.8-.2 1.1A3.5 3.5 0 0 1 18 17a3.5 3.5 0 0 1-3 3.4V12"/></svg></span><span class="map-node-title">الذكاء الاصطناعي</span><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span></a><a class="map-field anim" data-map-field="data" style="--d:650ms" href="#/field-data"><span class="map-node-ic field-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15v3M12 10v8M17 6v12"/></svg></span><span class="map-node-title">تحليل البيانات</span><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span></a><a class="map-field anim" data-map-field="web" style="--d:720ms" href="#/field-web"><span class="map-node-ic field-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="map-node-title">الويب والباك إند</span><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span></a><a class="map-field anim" data-map-field="auto" style="--d:790ms" href="#/field-auto"><span class="map-node-ic field-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></span><span class="map-node-title">الأتمتة والسكربتات</span><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span></a></div>
+  <div class="island-world anim" aria-label="خريطة جزر تعلم بايثون">
+ <div class="island-world-top"><div><span class="studio-kicker">YOUR ADVENTURE MAP</span><h3>رحلة الجزر البرمجية</h3><p>كل جزيرة محطة في رحلتك — افتحها وابدأ المهمة.</p></div><span class="world-compass">✧</span></div>
+ <div class="island-track">
+  <a class="island-node island-blue" data-adventure-stage="1" href="#/stage-1"><span class="island-number">01</span><span class="island-art"><i></i><b>⌨</b></span><strong>جزيرة الأساسيات</strong><small>Python Basics</small><em data-adventure-pct>0%</em></a>
+  <a class="island-node island-violet" data-adventure-stage="2" href="#/stage-2"><span class="island-number">02</span><span class="island-art"><i></i><b>◇</b></span><strong>قلعة OOP</strong><small>Object Oriented</small><em data-adventure-pct>0%</em></a>
+  <a class="island-node island-green" data-adventure-stage="3" href="#/stage-3"><span class="island-number">03</span><span class="island-art"><i></i><b>⚒</b></span><strong>ميناء المشاريع</strong><small>Build Projects</small><em data-adventure-pct>0%</em></a>
+  <a class="island-node island-gold" data-adventure-stage="4" href="#/stage-4"><span class="island-number">04</span><span class="island-art"><i></i><b>⌘</b></span><strong>جبل الأدوات</strong><small>Developer Tools</small><em data-adventure-pct>0%</em></a>
+ </div>
+ <div class="world-legend"><span><i class="legend-current"></i> محطتك الحالية</span><span><i class="legend-done"></i> مكتملة</span><span><i class="legend-next"></i> جاية في الطريق</span></div>
+</div>
+<div class="map-wrap"><div class="map-start anim"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4c4-2 8 2 12 0v10c-4 2-8-2-12 0"/></svg> ابدأ من هنا</div><div class="map-arrow anim" style="--d:90ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><a class="map-node anim" data-map-stage="1" style="--c1:#3776ab;--c2:#245a86;--d:130ms" href="#/stage-1"><span class="map-node-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="map-node-tt"><span class="map-node-step">الخطوة 1</span><span class="map-node-title">الأساسيات</span><span class="map-node-desc">12 درس</span></span><span class="map-node-side"><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span><span class="map-badge current-badge">انت هنا</span></span></a><div class="map-arrow anim" style="--d:180ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><a class="map-node anim" data-map-stage="2" style="--c1:#7c4dff;--c2:#512da8;--d:220ms" href="#/stage-2"><span class="map-node-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span><span class="map-node-tt"><span class="map-node-step">الخطوة 2</span><span class="map-node-title">البرمجة كائنية التوجه OOP</span><span class="map-node-desc">8 درس</span></span><span class="map-node-side"><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span><span class="map-badge current-badge">انت هنا</span></span></a><div class="map-arrow anim" style="--d:270ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><a class="map-node anim" data-map-stage="3" style="--c1:#0e9f8a;--c2:#076f60;--d:310ms" href="#/stage-3"><span class="map-node-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span class="map-node-tt"><span class="map-node-step">الخطوة 3</span><span class="map-node-title">مشاريع تثبّت اللي اتعلمته</span><span class="map-node-desc">6 درس</span></span><span class="map-node-side"><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span><span class="map-badge current-badge">انت هنا</span></span></a><div class="map-arrow anim" style="--d:360ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><a class="map-node anim" data-map-stage="4" style="--c1:#f59e0b;--c2:#d97706;--d:400ms" href="#/stage-4"><span class="map-node-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg></span><span class="map-node-tt"><span class="map-node-step">الخطوة 4</span><span class="map-node-title">أدوات الشغل الحقيقي</span><span class="map-node-desc">8 درس</span></span><span class="map-node-side"><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span><span class="map-badge current-badge">انت هنا</span></span></a><div class="map-arrow anim" style="--d:460ms" aria-hidden="true"><span class="map-line"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div><div class="map-decide anim" style="--d:500ms"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8z"/></svg> خلصت الأساس؟ اختار مجالك</div><div class="map-branch anim" style="--d:540ms" aria-hidden="true"><span></span><span></span><span></span><span></span></div><div class="map-fields"><a class="map-field anim" data-map-field="ai" style="--d:580ms" href="#/field-ai"><span class="map-node-ic field-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path hidden d="M12 4a3 3 0 0 0-3-1 3.5 3.5 0 0 0-3.5 3.5c-1 .5-1.5 1.4-1.5 2.5 0 .4.1.8.2 1.1A3.5 3.5 0 0 0 6 17a3.5 3.5 0 0 0 3 3.4V12"/><path d="M12 4a3 3 0 0 1 3-1 3.5 3.5 0 0 1 3.5 3.5c1 .5 1.5 1.4 1.5 2.5 0 .4-.1.8-.2 1.1A3.5 3.5 0 0 1 18 17a3.5 3.5 0 0 1-3 3.4V12"/></svg></span><span class="map-node-title">الذكاء الاصطناعي</span><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span></a><a class="map-field anim" data-map-field="data" style="--d:650ms" href="#/field-data"><span class="map-node-ic field-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15v3M12 10v8M17 6v12"/></svg></span><span class="map-node-title">تحليل البيانات</span><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span></a><a class="map-field anim" data-map-field="web" style="--d:720ms" href="#/field-web"><span class="map-node-ic field-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="map-node-title">الويب والباك إند</span><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span></a><a class="map-field anim" data-map-field="auto" style="--d:790ms" href="#/field-auto"><span class="map-node-ic field-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></span><span class="map-node-title">الأتمتة والسكربتات</span><span class="map-pct" data-map-pct>0%</span><span class="map-badge done-badge"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> خلصته</span></a></div>
    <div class="map-legend anim" style="--d:900ms">
     <span><i style="background:#dff5ec;border:2px solid var(--mint)"></i>خلصته</span>
     <span><i style="background:#fff3c4;border:2px solid var(--yellow)"></i>انت هنا</span>
@@ -1393,6 +1431,33 @@ footer{text-align:center;color:var(--mut);padding:10px 20px 40px;font-weight:700
  </section>
 </main>
 
+
+<section class="view" id="view-lab" hidden>
+ <div class="page-head anim">
+  <a class="back-btn" href="#/home">⌂ الرئيسية</a>
+  <div class="page-title-row"><span class="page-ic">✦</span><div class="page-tt"><h2>مركز التدريب</h2><p>اختبر فهمك وراجع الأساسيات في جلسات قصيرة.</p></div></div>
+ </div>
+ <div class="lab-layout">
+  <div class="lab-intro card"><span class="studio-kicker">YOUR PRACTICE ZONE</span><h2>كل محاولة بتقوّيك</h2><p>ابدأ باختبار قصير، وبعدها راجع المفاهيم اللي محتاجة تثبيت. نتيجتك بتتحفظ على جهازك.</p><div class="lab-stats"><div><b id="quizBest">—</b><small>أفضل نتيجة</small></div><div><b id="quizAttempts">0</b><small>عدد المحاولات</small></div><div><b id="reviewCount">0</b><small>دروس للمراجعة</small></div></div></div>
+  <div class="lab-card card" id="quizCard">
+   <div class="lab-card-head"><div><span class="studio-kicker">QUICK QUIZ</span><h3>اختبار أساسيات بايثون</h3></div><span class="lab-chip">5 أسئلة</span></div>
+   <p class="lab-muted">اختار إجابة واحدة لكل سؤال. هتشوف النتيجة والتفسير بعد ما تخلص.</p>
+   <div id="quizMount"></div>
+   <div class="lab-buttons"><button class="btn btn-y" id="startQuiz">ابدأ الاختبار</button><button class="btn btn-g lab-secondary" id="resetQuiz" type="button">إعادة ضبط</button></div>
+  </div>
+  <div class="lab-card card">
+   <div class="lab-card-head"><div><span class="studio-kicker">SMART REVIEW</span><h3>قائمة المراجعة</h3></div><span class="lab-chip">على حسب تقدمك</span></div>
+   <p class="lab-muted">الدروس اللي لسه مش متعلّم عليها هتظهر هنا عشان ترجع لها بسهولة.</p>
+   <div id="reviewList" class="review-list"></div>
+  </div>
+  <div class="lab-card card">
+   <div class="lab-card-head"><div><span class="studio-kicker">YOUR DATA</span><h3>نسخة احتياطية لتقدمك</h3></div><span class="lab-chip">Local save</span></div>
+   <p class="lab-muted">احتفظ بنسخة من العلامات والنتائج، واسترجعها لو فتحت الموقع على جهاز تاني.</p>
+   <div class="backup-actions"><button class="btn btn-y" id="exportProgress" type="button">تصدير التقدم</button><label class="btn btn-g file-import">استيراد نسخة<input id="importProgress" type="file" accept="application/json,.json"></label></div>
+   <p class="backup-note">ملاحظة: التقدم محفوظ محليًا في المتصفح، ومش بيتزامن تلقائيًا بين الأجهزة.</p>
+  </div>
+ </div>
+</section>
 <footer>اتعملت مخصوص لأحمد — بايثون أولوية، وكل خطوة بتتقاس هنا.</footer>
 
 <nav class="bnav" aria-label="تنقل">
@@ -1402,141 +1467,81 @@ footer{text-align:center;color:var(--mut);padding:10px 20px 40px;font-weight:700
  <a href="#/core" data-nav="core"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>الأساس</a>
  <a href="#/fields" data-nav="fields"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8z"/></svg>المجالات</a>
  <a href="#/plan" data-nav="plan"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>نظامي</a>
+
+ <a href="#/lab" data-nav="lab"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l1 4 3 2v9a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9l3-2 1-4Z"/><path d="M9 13h6M12 10v6"/></svg>تدريب</a>
 </nav>
 <div class="toast" id="toast"><span id="toastTxt"></span></div>
 
 <script>
-const KEY="ahmed-python-roadmap-v1";
-let saved={};
-try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const KEY="ahmed-python-roadmap-v1", LAB_KEY="ahmed-python-roadmap-lab-v2";
+let saved={}; let labData={attempts:0,best:null,lastScore:null};
+try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){saved={}}
+try{labData=Object.assign(labData,JSON.parse(localStorage.getItem(LAB_KEY)||"{}")||{})}catch(e){}
 const boxes=[...document.querySelectorAll("[data-lesson]")];
 const coreIds=new Set([...document.querySelectorAll(".stage [data-lesson]")].map(b=>b.dataset.lesson));
-function applyDefaults(){
- boxes.forEach(b=>{
-  const id=b.dataset.lesson;
-  b.checked = id in saved ? !!saved[id] : b.dataset.default==="1";
- });
-}
-function toast(msg){
- const t=document.getElementById("toast");
- document.getElementById("toastTxt").textContent=msg;
- t.classList.add("show"); clearTimeout(t._h);
- t._h=setTimeout(()=>t.classList.remove("show"),2600);
-}
+const ROUTES={home:"home",map:"map",dash:"dash",core:"core",fields:"fields",plan:"plan",lab:"lab",
+ "stage-1":"stage-1","stage-2":"stage-2","stage-3":"stage-3","stage-4":"stage-4",
+ "field-ai":"field-ai","field-data":"field-data","field-web":"field-web","field-auto":"field-auto",
+ "field-ai-projects":"field-ai-projects","field-ai-fit":"field-ai-fit","field-data-projects":"field-data-projects","field-data-fit":"field-data-fit",
+ "field-web-projects":"field-web-projects","field-web-fit":"field-web-fit","field-auto-projects":"field-auto-projects","field-auto-fit":"field-auto-fit"};
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){toast("تعذر الحفظ — مساحة المتصفح قد تكون ممتلئة")}}
+function applyDefaults(){boxes.forEach(b=>{const id=b.dataset.lesson;b.checked=Object.prototype.hasOwnProperty.call(saved,id)?!!saved[id]:b.dataset.default==="1"})}
+function toast(msg){const t=document.getElementById("toast");if(!t)return;document.getElementById("toastTxt").textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2600)}
+function pct(done,total){return total?Math.round(done/total*100):0}
 function refresh(){
- boxes.forEach(b=>b.closest(".lesson").classList.toggle("done",b.checked));
- const core=boxes.filter(b=>coreIds.has(b.dataset.lesson));
- const done=core.filter(b=>b.checked).length, total=core.length;
- const pct=Math.round(done/total*100);
- document.getElementById("ringPct").textContent=pct+"%";
- document.getElementById("ringProg").style.strokeDashoffset=(339.3*(1-done/total)).toFixed(1);
- document.getElementById("statDone").textContent=done;
- document.getElementById("statLeft").textContent=total-done;
- document.getElementById("homeCorePct").textContent=pct+"%";
- const mt=document.getElementById("dashTotalPct"); if(mt) mt.textContent=pct+"%";
- const hd=document.getElementById("homeDashPct"); if(hd) hd.textContent=pct+"%";
- const dop=document.getElementById("dashOverallPct"); if(dop) dop.textContent=pct+"%";
- const dob=document.getElementById("dashOverallBar"); if(dob) dob.style.width=pct+"%";
- const ddc=document.getElementById("dashDoneCount"); if(ddc) ddc.textContent=done+" / "+total;
- const dlc=document.getElementById("dashLeftCount"); if(dlc) dlc.textContent=total-done;
- document.querySelectorAll(".stage").forEach(st=>{
-  const bs=[...st.querySelectorAll("[data-lesson]")];
-  const p=Math.round(bs.filter(b=>b.checked).length/bs.length*100);
-  st.querySelector("[data-stage-pct]").textContent=p+"%";
-  st.querySelector("[data-stage-bar]").style.width=p+"%";
-  const card=document.querySelector('[data-menu-stage="'+st.dataset.stage+'"]');
-  if(card){card.querySelector("[data-menu-pct]").textContent=p+"%";
-           card.querySelector("[data-menu-bar]").style.width=p+"%";}
- });
- document.querySelectorAll(".field").forEach(f=>{
-  const bs=[...f.querySelectorAll("[data-lesson]")];
-  const p=Math.round(bs.filter(b=>b.checked).length/bs.length*100)+"%";
-  f.querySelector("[data-field-pct]").textContent=p;
-  const card=document.querySelector('[data-field-card="'+f.dataset.field+'"]');
-  if(card){card.querySelector("[data-field-pct]").textContent=p;
-    const fb=card.querySelector("[data-field-bar]"); if(fb) fb.style.width=p;}
- });
- /* roadmap map nodes */
+ boxes.forEach(b=>{const row=b.closest(".lesson");if(row)row.classList.toggle("done",b.checked)});
+ const core=boxes.filter(b=>coreIds.has(b.dataset.lesson));const done=core.filter(b=>b.checked).length,total=core.length,p=pct(done,total);
+ const set=(id,v)=>{const el=document.getElementById(id);if(el)el.textContent=v};
+ set("ringPct",p+"%");const ring=document.getElementById("ringProg");if(ring)ring.style.strokeDashoffset=(339.3*(1-p/100)).toFixed(1);
+ set("statDone",done);set("statTotal",total);set("statLeft",total-done);set("homeCorePct",p+"%");set("dashTotalPct",p+"%");set("homeDashPct",p+"%");set("dashOverallPct",p+"%");set("dashDoneCount",done+" / "+total);set("dashLeftCount",total-done);
+ const bar=document.getElementById("dashOverallBar");if(bar)bar.style.width=p+"%";
  let currentStage=null;
- document.querySelectorAll(".stage").forEach(st=>{
-  const bs=[...st.querySelectorAll("[data-lesson]")];
-  const dn=bs.filter(b=>b.checked).length, p=Math.round(dn/bs.length*100);
-  const node=document.querySelector('[data-map-stage="'+st.dataset.stage+'"]');
-  if(node){node.querySelector("[data-map-pct]").textContent=p+"%";
-    node.classList.toggle("done-node",dn===bs.length);
-    if(dn<bs.length && currentStage===null) currentStage=st.dataset.stage;
-    node.classList.remove("current-node");}
+ document.querySelectorAll(".stage").forEach(st=>{const bs=[...st.querySelectorAll("[data-lesson]")],dn=bs.filter(b=>b.checked).length,sp=pct(dn,bs.length),sid=st.dataset.stage;
+  const label=st.querySelector("[data-stage-pct]");if(label)label.textContent=sp+"%";const sb=st.querySelector("[data-stage-bar]");if(sb)sb.style.width=sp+"%";
+  const card=document.querySelector('[data-menu-stage="'+sid+'"]');if(card){const cp=card.querySelector("[data-menu-pct]"),cb=card.querySelector("[data-menu-bar]");if(cp)cp.textContent=sp+"%";if(cb)cb.style.width=sp+"%"}
+  const node=document.querySelector('[data-map-stage="'+sid+'"]');if(node){const np=node.querySelector("[data-map-pct]");if(np)np.textContent=sp+"%";node.classList.toggle("done-node",dn===bs.length);node.classList.remove("current-node");}
+  const island=document.querySelector('[data-adventure-stage="'+sid+'"]');if(island){const ip=island.querySelector("[data-adventure-pct]");if(ip)ip.textContent=sp+"%";island.classList.toggle("done-node",dn===bs.length);island.classList.remove("current-node");}
+  const dnode=document.querySelector('[data-dash-stage="'+sid+'"]');if(dnode){const dp=dnode.querySelector("[data-dash-pct]");if(dp)dp.textContent=sp+"%";dnode.classList.toggle("done-node",dn===bs.length);dnode.classList.remove("current-node")}
+  const sk=document.querySelector('[data-dash-skill-pct="'+sid+'"]');if(sk)sk.textContent=sp+"%";const skb=document.querySelector('[data-dash-skill-bar="'+sid+'"]');if(skb)skb.style.width=sp+"%";
+  if(dn<bs.length&&currentStage===null)currentStage=sid;
  });
- if(currentStage){const cn=document.querySelector('[data-map-stage="'+currentStage+'"]');
-  if(cn) cn.classList.add("current-node");}
- document.querySelectorAll(".field").forEach(f=>{
-  const bs=[...f.querySelectorAll("[data-lesson]")];
-  const dn=bs.filter(b=>b.checked).length;
-  const node=document.querySelector('[data-map-field="'+f.dataset.field+'"]');
-  if(node){node.querySelector("[data-map-pct]").textContent=Math.round(dn/bs.length*100)+"%";
-    node.classList.toggle("done-node",dn===bs.length);}
+ if(currentStage){[document.querySelector('[data-map-stage="'+currentStage+'"]'),document.querySelector('[data-dash-stage="'+currentStage+'"]'),document.querySelector('[data-adventure-stage="'+currentStage+'"]')].forEach(n=>n&&n.classList.add("current-node"))}
+ document.querySelectorAll(".field").forEach(f=>{const bs=[...f.querySelectorAll("[data-lesson]")],dn=bs.filter(b=>b.checked).length,fp=pct(dn,bs.length)+"%",fid=f.dataset.field;
+  const el=f.querySelector("[data-field-pct]");if(el)el.textContent=fp;const card=document.querySelector('[data-field-card="'+fid+'"]');if(card){const cp=card.querySelector("[data-field-pct]"),cb=card.querySelector("[data-field-bar]");if(cp)cp.textContent=fp;if(cb)cb.style.width=fp}
+  const node=document.querySelector('[data-map-field="'+fid+'"]');if(node){const np=node.querySelector("[data-map-pct]");if(np)np.textContent=fp;node.classList.toggle("done-node",dn===bs.length)}
+  const dnode=document.querySelector('[data-dash-field="'+fid+'"]');if(dnode){const dp=dnode.querySelector("[data-dash-pct]");if(dp)dp.textContent=fp;dnode.classList.toggle("done-node",dn===bs.length)}
  });
- /* dashboard graph nodes + skill bars */
- document.querySelectorAll(".stage").forEach(st=>{
-  const bs=[...st.querySelectorAll("[data-lesson]")];
-  const dn=bs.filter(b=>b.checked).length, p=Math.round(dn/bs.length*100);
-  const node=document.querySelector('[data-dash-stage="'+st.dataset.stage+'"]');
-  if(node){node.querySelector("[data-dash-pct]").textContent=p+"%";
-    node.classList.toggle("done-node",dn===bs.length);
-    node.classList.toggle("current-node",st.dataset.stage===currentStage);}
-  const sp=document.querySelector('[data-dash-skill-pct="'+st.dataset.stage+'"]');
-  if(sp) sp.textContent=p+"%";
-  const sb=document.querySelector('[data-dash-skill-bar="'+st.dataset.stage+'"]');
-  if(sb) sb.style.width=p+"%";
- });
- document.querySelectorAll(".field").forEach(f=>{
-  const bs=[...f.querySelectorAll("[data-lesson]")];
-  const dn=bs.filter(b=>b.checked).length;
-  const node=document.querySelector('[data-dash-field="'+f.dataset.field+'"]');
-  if(node){node.querySelector("[data-dash-pct]").textContent=Math.round(dn/bs.length*100)+"%";
-    node.classList.toggle("done-node",dn===bs.length);}
- });
- const next=core.find(b=>!b.checked);
- document.getElementById("nextTitle").textContent=next?next.closest(".lesson").querySelector(".lesson-title").textContent.trim():"خلصت الأساس كله يا بطل";
- document.getElementById("nextDesc").textContent=next?next.closest(".lesson").querySelector(".lesson-desc").textContent.trim():"دلوقتي اختار مجالك وابدأ خطته.";
- document.getElementById("nextCard").href=next?"#/stage-"+next.closest(".stage").dataset.stage:"#/fields";
- const dn2=document.getElementById("dashNext"); if(dn2) dn2.textContent=next?next.closest(".lesson").querySelector(".lesson-title").childNodes[0].textContent.trim():"اختار مجالك";
+ const next=core.find(b=>!b.checked),title=next?next.closest(".lesson").querySelector(".lesson-title").textContent.trim():"خلصت الأساس كله يا بطل",desc=next?next.closest(".lesson").querySelector(".lesson-desc").textContent.trim():"دلوقتي اختار مجالك وابدأ خطته.";
+ set("nextTitle",title);set("nextDesc",desc);const nc=document.getElementById("nextCard");if(nc)nc.href=next?"#/stage-"+next.closest(".stage").dataset.stage:"#/fields";
+ const dn2=document.getElementById("dashNext");if(dn2)dn2.textContent=next?title:"اختار مجالك";
+ renderReview();renderLabStats();
 }
-boxes.forEach(b=>b.addEventListener("change",()=>{
- saved[b.dataset.lesson]=b.checked;
- try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}
- refresh();
- if(b.checked) toast("أحسنت يا أحمد — اتعلّم عليها صح");
-}));
-document.getElementById("resetBtn").addEventListener("click",()=>{
- saved={}; try{localStorage.removeItem(KEY)}catch(e){}
- applyDefaults(); refresh(); toast("رجعنا للوضع الأصلي");
-});
-/* snake tap */
-const snake=document.getElementById("snake");
-if(snake) snake.addEventListener("click",()=>{
- snake.classList.remove("boop"); void snake.getBoundingClientRect();
- snake.classList.add("boop"); toast("الثعبان صاحي وبيشجعك");
-});
-/* SPA router: every menu opens its own page, nothing stacked */
-const ROUTES={"home":"home","map":"map","dash":"dash","core":"core","fields":"fields","plan":"plan",
- "stage-1":"core","stage-2":"core","stage-3":"core","stage-4":"core",
- "field-ai":"fields","field-data":"fields","field-web":"fields","field-auto":"fields",
- "field-ai-projects":"fields","field-ai-fit":"fields","field-data-projects":"fields","field-data-fit":"fields",
- "field-web-projects":"fields","field-web-fit":"fields","field-auto-projects":"fields","field-auto-fit":"fields"};
-function route(){
- let name=(location.hash||"#/home").replace("#/","").replace("#","");
- if(!(name in ROUTES)) name="home";
- document.querySelectorAll(".view").forEach(v=>{
-  const on=v.id==="view-"+name;
-  v.hidden=!on; v.classList.toggle("active",on);
- });
- document.querySelector(".hero").style.display = name==="home" ? "" : "none";
- document.querySelectorAll(".bnav a").forEach(a=>a.classList.toggle("on",a.dataset.nav===ROUTES[name]));
- window.scrollTo(0,0);
-}
+boxes.forEach(b=>b.addEventListener("change",()=>{saved[b.dataset.lesson]=b.checked;persist();refresh();if(b.checked)toast("أحسنت — تقدمك اتحفظ") }));
+const reset=document.getElementById("resetBtn");if(reset)reset.addEventListener("click",()=>{if(!confirm("متأكد إنك عايز ترجع العلامات الافتراضية؟"))return;saved={};try{localStorage.removeItem(KEY)}catch(e){}applyDefaults();refresh();toast("رجعنا للعلامات الافتراضية")});
+const snake=document.getElementById("snake");if(snake)snake.addEventListener("click",()=>{snake.classList.remove("boop");void snake.getBoundingClientRect();snake.classList.add("boop");toast("الثعبان صاحي وبيشجعك")});
+function route(){let name=(location.hash||"#/home").replace("#/","").replace("#","");if(!(name in ROUTES))name="home";document.querySelectorAll(".view").forEach(v=>{const on=v.id==="view-"+name;v.hidden=!on;v.classList.toggle("active",on)});const hero=document.querySelector(".hero");if(hero)hero.style.display=name==="home"?"":"none";document.querySelectorAll(".bnav a").forEach(a=>a.classList.toggle("on",a.dataset.nav===((name.startsWith("stage-")?"core":name.startsWith("field-")?"fields":name))));window.scrollTo({top:0,behavior:"smooth"});if(name==="lab")renderReview()}
 window.addEventListener("hashchange",route);
-applyDefaults(); refresh(); route();
+
+const questions=[
+ {q:"إيه نوع البيانات الناتج من input()؟",o:["int","str","bool","float"],a:1,e:"input() بترجع نص string حتى لو المستخدم كتب أرقام."},
+ {q:"أنهي كلمة بنستخدمها لتعريف دالة؟",o:["func","define","def","function"],a:2,e:"الكلمة المحجوزة لتعريف الدوال في Python هي def."},
+ {q:"إيه ناتج len([4, 7, 9])؟",o:["2","3","4","9"],a:1,e:"len() بترجع عدد العناصر، والقائمة فيها 3 عناصر."},
+ {q:"أنهي تركيب مناسب للتعامل مع حالة بديلة؟",o:["if / else","for / in","try / def","class / self"],a:0,e:"if وelse بيساعدوا البرنامج يختار بين مسارات مختلفة."},
+ {q:"إيه وظيفة return جوه الدالة؟",o:["تطبع النتيجة فقط","توقف البرنامج كله","ترجع قيمة من الدالة","تكرر الكود"],a:2,e:"return بترجع قيمة لمكان استدعاء الدالة."},
+ {q:"إزاي توصل لقيمة في dictionary اسمها user؟",o:["data.user()","data['user']","data(user)","data->user"],a:1,e:"القاموس بيستخدم المفتاح للوصول للقيمة، مثل data['user']."},
+ {q:"أنهي حلقة مناسبة للتكرار على عناصر list؟",o:["while فقط","repeat","for item in list","loop list"],a:2,e:"for item in list بتمر على العناصر واحدًا واحدًا."},
+ {q:"إيه دور __init__ في الكلاس؟",o:["حذف الكائن","تهيئة الكائن عند إنشائه","استيراد مكتبة","إنهاء الحلقة"],a:1,e:"__init__ بتجهز خصائص الكائن وقت إنشائه."}
+];
+let activeQuestions=[],quizStarted=false;
+function renderLabStats(){const attempts=document.getElementById("quizAttempts"),best=document.getElementById("quizBest");if(attempts)attempts.textContent=labData.attempts||0;if(best)best.textContent=labData.best===null||labData.best===undefined?"—":labData.best+"/5"}
+function renderReview(){const mount=document.getElementById("reviewList");if(!mount)return;const pending=boxes.filter(b=>!b.checked&&coreIds.has(b.dataset.lesson));const count=document.getElementById("reviewCount");if(count)count.textContent=pending.length;mount.innerHTML="";if(!pending.length){mount.innerHTML='<div class="review-empty">ممتاز! كل دروس الأساس متعلّم عليها. اختبر نفسك عشان تتأكد إن المعلومة ثابتة.</div>';return}pending.slice(0,7).forEach(b=>{const row=b.closest(".lesson"),title=row?.querySelector(".lesson-title")?.textContent.trim()||b.dataset.lesson,stage=row?.closest(".stage")?.dataset.stage||1;const item=document.createElement("div");item.className="review-item";const info=document.createElement("div"),strong=document.createElement("b"),small=document.createElement("small"),link=document.createElement("a");strong.textContent=title;small.textContent="لسه محتاج مراجعة";info.append(strong,small);link.href="#/stage-"+stage;link.textContent="افتح الدرس ←";item.append(info,link);mount.append(item)})}
+function saveLab(){try{localStorage.setItem(LAB_KEY,JSON.stringify(labData))}catch(e){}}
+function startQuiz(){activeQuestions=[...questions].sort(()=>Math.random()-.5).slice(0,5);quizStarted=true;const mount=document.getElementById("quizMount");mount.innerHTML="";activeQuestions.forEach((q,i)=>{const wrap=document.createElement("div");wrap.className="quiz-question";const h=document.createElement("h4");h.textContent=(i+1)+". "+q.q;const opts=document.createElement("div");opts.className="quiz-options";q.o.forEach((o,j)=>{const label=document.createElement("label");label.className="quiz-option";const input=document.createElement("input");input.type="radio";input.name="q"+i;input.value=j;const span=document.createElement("span");span.textContent=o;label.append(input,span);opts.append(label)});wrap.append(h,opts);mount.append(wrap)});document.getElementById("startQuiz").textContent="تسليم الإجابات"}
+function submitQuiz(){if(!quizStarted){startQuiz();return}let score=0,missing=false;activeQuestions.forEach((q,i)=>{const checked=document.querySelector('input[name="q'+i+'"]:checked');if(!checked)missing=true;else if(Number(checked.value)===q.a)score++});if(missing){toast("جاوب على الأسئلة الخمسة الأول");return}labData.attempts=(labData.attempts||0)+1;labData.lastScore=score;labData.best=Math.max(labData.best??0,score);saveLab();renderLabStats();const mount=document.getElementById("quizMount");mount.innerHTML='';const result=document.createElement("div");result.className="quiz-result";const heading=document.createElement("b");heading.textContent="نتيجتك: "+score+" من 5";result.append(heading);activeQuestions.forEach((q,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');const p=document.createElement("p");p.className="quiz-explain";p.textContent=(Number(chosen.value)===q.a?"✓ صح — ":"✕ راجعها — ")+q.e;result.append(p)});mount.append(result);document.getElementById("startQuiz").textContent="اختبار جديد";quizStarted=false;toast("خلصت الاختبار — نتيجتك اتحفظت")}
+const start=document.getElementById("startQuiz");if(start)start.addEventListener("click",()=>quizStarted?submitQuiz():startQuiz());const resetQuiz=document.getElementById("resetQuiz");if(resetQuiz)resetQuiz.addEventListener("click",()=>{quizStarted=false;document.getElementById("quizMount").innerHTML="";const b=document.getElementById("startQuiz");b.textContent="ابدأ الاختبار";toast("الاختبار جاهز من جديد")});
+const exp=document.getElementById("exportProgress");if(exp)exp.addEventListener("click",()=>{const payload={app:"Python Roadmap",version:2,exportedAt:new Date().toISOString(),progress:saved,lab:labData};const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="python-roadmap-progress.json";a.click();URL.revokeObjectURL(url);toast("نسخة التقدم جاهزة")});
+const imp=document.getElementById("importProgress");if(imp)imp.addEventListener("change",async e=>{const file=e.target.files?.[0];if(!file)return;try{const data=JSON.parse(await file.text()),progress=data.progress||data;if(!progress||typeof progress!=="object"||Array.isArray(progress))throw new Error("bad");saved={};boxes.forEach(b=>{if(Object.prototype.hasOwnProperty.call(progress,b.dataset.lesson))saved[b.dataset.lesson]=!!progress[b.dataset.lesson]});if(data.lab&&typeof data.lab==="object")labData=Object.assign(labData,data.lab);persist();saveLab();applyDefaults();refresh();toast("تم استيراد تقدمك بنجاح")}catch(err){toast("ملف النسخة الاحتياطية غير صالح")}finally{e.target.value=""}});
+applyDefaults();refresh();route();
 </script>
 </body>
 </html>
