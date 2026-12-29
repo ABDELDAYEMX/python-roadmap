@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
 <meta name="description" content="رحلة تعلم Python تفاعلية: خريطة طريق، دروس، تقدم محفوظ، اختبارات ومراجعة عملية.">
-<meta name="theme-color" content="#0c1a2c">
-<title>Python Island V4 | رحلتي في تعلم بايثون</title>
+<meta name="theme-color" content="#10172b">
+<title>Python Island V5 | رحلتي في تعلم بايثون</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Kufi+Arabic:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -461,6 +461,142 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e6b9
 .python-status{font-size:.72rem;color:var(--mut);margin-inline-start:auto}
 .v3-note{font-size:.72rem;color:var(--mut);line-height:1.6;margin-top:9px}
 @media(max-width:680px){.v3-grid{grid-template-columns:1fr}.v3-card.full{grid-column:auto}.v3-card{padding:15px}.python-editor{min-height:160px}.smart-item{align-items:flex-start}.smart-item button{padding:8px}}
+
+
+/* =========================================================
+   PYTHON ISLAND V5 — COLOR & ICON DESIGN SYSTEM
+   A calmer premium palette: midnight / indigo / aqua / amber
+   ========================================================= */
+:root{
+  --ink:#10172b;
+  --ink2:#1a2744;
+  --paper:#f3f6fc;
+  --paper2:#ffffff;
+  --blue:#5865e8;
+  --blue-d:#3946bd;
+  --yellow:#ffbd59;
+  --mint:#16b8a6;
+  --txt:#182238;
+  --mut:#68758c;
+  --line:#e1e7f1;
+  --card:#ffffff;
+  --shadow:0 18px 42px -24px rgba(22,35,67,.28);
+  --purple:#8b5cf6;
+  --cyan:#20b9d4;
+  --coral:#f07878;
+}
+body{
+  background:
+    radial-gradient(900px 420px at 100% 0%,rgba(88,101,232,.075),transparent 65%),
+    radial-gradient(700px 380px at 0% 35%,rgba(22,184,166,.055),transparent 65%),
+    var(--paper);
+  color:var(--txt);
+}
+.hero{background:radial-gradient(110% 100% at 82% -12%,#354777 0,#1b2949 43%,var(--ink) 78%)}
+.hero-wave path{fill:var(--paper)!important}
+.brand .logo{
+  background:linear-gradient(145deg,#6877ff,#3946bd);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 10px 24px rgba(68,83,211,.35),inset 0 1px 0 rgba(255,255,255,.28);
+}
+.pill{background:rgba(255,189,89,.10);border-color:rgba(255,189,89,.28);color:#ffd995}
+.eyebrow{color:#80e7dc}
+h1 .hl{color:#ffcf7d}
+h1 .hl svg{color:#36d2c0}
+.btn-y{background:linear-gradient(135deg,#ffd17b,#ffb84e);color:#35230a;box-shadow:0 12px 28px -12px rgba(255,184,78,.65)}
+.btn-g{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.25)}
+.card,.stage,.field,.menu-card,.map-node,.map-field,.lesson,.fcard,.ffit,.fproj{
+  border-color:var(--line);
+}
+.card{box-shadow:0 16px 36px -25px rgba(27,43,78,.3)}
+.ring .track{stroke:#e8edf6}
+.ring .prog{stroke:var(--mint)}
+.stat .ic{color:var(--blue)}
+.next-card{background:linear-gradient(135deg,#202e52,#111a31 76%);box-shadow:0 18px 36px -20px rgba(17,26,49,.5)}
+.next-card .ic{color:#ffca70}
+.stage-ic,.page-ic,.menu-ic,.lesson-ic,.map-node-ic,.field-ic,.fcard-ic,.fnode-ic,.fproj-ic,.ffit-ic{
+  position:relative;isolation:isolate;overflow:hidden;
+  box-shadow:0 12px 24px -15px var(--c2,#3946bd),inset 0 1px 0 rgba(255,255,255,.28);
+}
+.stage-ic::after,.page-ic::after,.menu-ic::after,.lesson-ic::after,.map-node-ic::after,.field-ic::after,.fcard-ic::after,.fnode-ic::after,.fproj-ic::after,.ffit-ic::after{
+  content:"";position:absolute;inset:1px;border-radius:inherit;
+  background:linear-gradient(145deg,rgba(255,255,255,.20),transparent 48%);
+  pointer-events:none;z-index:-1;
+}
+.stage-ic{background:linear-gradient(145deg,#6b7aff,#3c4ac2);color:#fff}
+.page-ic{background:linear-gradient(145deg,#6d7cff,#414ecb);box-shadow:0 14px 28px -12px rgba(65,78,203,.5)}
+.field[data-field=ai] .field-ic{background:linear-gradient(145deg,#ffca70,#e88b3d)}
+.field[data-field=data] .field-ic{background:linear-gradient(145deg,#27c9b2,#0b887f)}
+.field[data-field=web] .field-ic{background:linear-gradient(145deg,#6e7bff,#4652c8)}
+.field[data-field=auto] .field-ic{background:linear-gradient(145deg,#35bfd8,#24749f)}
+.field-ic{border-radius:20px}
+.chip{background:#edf1ff;color:#4552bc;border:1px solid #dfe5ff}
+.fcard{background:linear-gradient(155deg,#fff 0%,#f8faff 100%);box-shadow:0 18px 38px -25px rgba(27,43,78,.35)}
+.fcard:hover{box-shadow:0 24px 44px -24px rgba(27,43,78,.42)}
+.fcard-ic,.fnode-ic,.fproj-ic,.ffit-ic{border-radius:22px}
+.fcard-bar,.menu-bar,.fcard-bar{background:#e9eef7}
+.fcard-bar i,.menu-bar i{background:linear-gradient(90deg,#16b8a6,#56d7c5)}
+.fpanel .fnode.lesson{background:linear-gradient(145deg,#202f55,#111b33);box-shadow:0 14px 30px -20px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.035)}
+.fnode-step{color:#ffd28a}
+.fnode .f-en{color:#aebde0}
+.fnode .lesson-desc{color:#c0cbe0}
+.fnode.done{border-color:#25c8ae;box-shadow:0 0 0 2px rgba(37,200,174,.12),0 16px 30px -20px rgba(0,0,0,.65)}
+.fnode.done .lesson-title{color:#8ce9dc}
+.lesson{background:rgba(255,255,255,.94);box-shadow:0 10px 26px -22px rgba(27,43,78,.32)}
+.lesson:hover{background:#f8faff;border-color:#cbd5ff}
+.lesson .box{border-color:#b9c4d8;background:#fff}
+.lesson input:checked ~ .box{background:var(--mint);border-color:var(--mint)}
+.tag{background:#fff4df;color:#91601b;border-color:#f3d69e}
+.stage-bar{background:#e8edf6}
+.stage-bar i{background:linear-gradient(90deg,#16b8a6,#69ddcb)}
+.map-start{background:linear-gradient(135deg,#26365e,#121d37);color:#ffd58c}
+.map-arrow{color:var(--blue)}
+.map-line{border-color:#c6d0e2}
+.map-node{background:linear-gradient(145deg,#fff,#f9fbff);box-shadow:0 12px 28px -22px rgba(27,43,78,.35)}
+.map-node:hover{border-color:#aebaff;box-shadow:0 18px 34px -22px rgba(67,82,190,.28)}
+.map-field{background:linear-gradient(145deg,#fff,#f8faff)}
+.map-field[data-map-field=ai] .map-node-ic{background:linear-gradient(145deg,#ffca70,#e88b3d)}
+.map-field[data-map-field=data] .map-node-ic{background:linear-gradient(145deg,#27c9b2,#0b887f)}
+.done-badge{background:#e1f8f3;color:#087c70}
+.current-badge{background:#fff2dc;color:#94601a;border-color:#f3d39c}
+.map-node.current-node{border-color:#ffbd59;box-shadow:0 0 0 3px rgba(255,189,89,.18),0 16px 32px -22px rgba(27,43,78,.4)}
+.map-decide{background:linear-gradient(135deg,#26365e,#121d37)}
+.map-decide .ic{color:#ffd17b}
+.plan .ic{color:var(--blue)}
+.note{background:#fff8e9;border-color:#f0d69f;color:#76511d}
+.back-btn{color:var(--blue-d);background:#fff;border-color:#e0e6f1}
+.menu-card{background:linear-gradient(145deg,#fff,#fbfcff)}
+.menu-card:hover{border-color:#c8d1ff;box-shadow:0 18px 36px -22px rgba(67,82,190,.26)}
+.menu-chev{color:var(--blue-d);background:#f3f5ff;border-color:#e1e5ff}
+.bnav{background:rgba(16,23,43,.96);border:1px solid rgba(255,255,255,.08);box-shadow:0 18px 42px -14px rgba(13,22,44,.55)}
+.bnav a{color:#aebbd5}
+.bnav a.on{background:linear-gradient(135deg,rgba(88,101,232,.28),rgba(22,184,166,.16));color:#aebaff;box-shadow:inset 0 0 0 1px rgba(143,155,255,.16)}
+.bnav a.on .ic{filter:drop-shadow(0 0 7px rgba(143,155,255,.42))}
+.toast span{background:#172441;color:#ffda99;border:1px solid rgba(255,255,255,.1)}
+/* Unified icon language: consistent stroke, optical balance and micro-interaction */
+svg.ic{stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.stage-ic .ic,.page-ic .ic,.menu-ic .ic,.lesson-ic .ic,.map-node-ic .ic,.field-ic .ic,.fcard-ic .ic,.fnode-ic .ic,.fproj-ic .ic,.ffit-ic .ic{
+  filter:drop-shadow(0 2px 2px rgba(12,20,42,.18));
+}
+.menu-ic,.lesson-ic,.map-node-ic,.stage-ic,.page-ic,.field-ic{transition:transform .25s var(--ease-out),box-shadow .25s var(--ease-out),filter .25s}
+.menu-card:hover .menu-ic,.lesson:hover .lesson-ic,.map-node:hover .map-node-ic,.field-head:hover .field-ic{transform:translateY(-2px) rotate(-2deg);filter:saturate(1.12)}
+.stat .ic{padding:5px;border-radius:11px;background:#edf1ff;box-sizing:content-box}
+.ring-card .ring b{color:#28365a}
+@media(max-width:560px){
+  body{font-size:15.5px}
+  .hero-in{padding-inline:16px}
+  main{padding-inline:15px}
+  .stage-ic,.field-ic{width:48px;height:48px;border-radius:15px}
+  .menu-ic,.lesson-ic,.map-node-ic{width:50px;height:50px;border-radius:16px}
+  .menu-ic .ic,.lesson-ic .ic,.map-node-ic .ic{width:26px;height:26px}
+  .fcard{padding:20px 17px;border-radius:24px}
+  .fcard-ic{width:66px;height:66px;border-radius:20px}
+  .fcard-ic .ic{width:34px;height:34px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
 
 </style>
 </head>
